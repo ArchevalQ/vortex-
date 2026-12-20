@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VORTEX | Official Community</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:#080710;color:white;font-family:Arial,sans-serif;overflow-x:hidden}
+
+header{
+height:75px;display:flex;justify-content:space-between;
+align-items:center;padding:0 8%;
+background:#0e0b19;border-bottom:1px solid #382052;
+position:sticky;top:0;z-index:10
+}
+.logo{font-size:27px;font-weight:900;letter-spacing:5px;color:#b78aff;text-shadow:0 0 20px #9b59ff}
+nav a{color:#ccc;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:#b78aff}
+
+.hero{
+min-height:90vh;display:flex;align-items:center;
+justify-content:center;flex-direction:column;text-align:center;
+padding:30px 20px;
+background:radial-gradient(circle,#43216d 0%,#171024 40%,#080710 75%)
+}
+.tag{border:1px solid #8952c9;padding:9px 20px;border-radius:30px;color:#c7a4ff;font-size:12px;letter-spacing:3px;margin-bottom:30px}
+.hero h1{font-size:clamp(55px,12vw,110px);letter-spacing:12px;color:#c6a1ff;text-shadow:0 0 35px #a45aff;animation:glow 3s infinite alternate}
+@keyframes glow{from{text-shadow:0 0 15px #a45aff}to{text-shadow:0 0 50px #a45aff,0 0 90px #7433b8}}
+.hero p{color:#bbb1ca;font-size:18px;margin:25px 0 35px;line-height:1.7}
+
+.buttons{display:flex;gap:15px;flex-wrap:wrap;justify-content:center}
+.btn{padding:16px 30px;border-radius:9px;text-decoration:none;font-weight:bold;transition:.3s}
+.primary{background:linear-gradient(90deg,#7135c7,#a46cff);color:white;box-shadow:0 0 25px #8545e855}
+.secondary{border:1px solid #8651b7;color:#d1b5ff}
+.btn:hover{transform:translateY(-5px)}
+
+section{padding:85px 8%;text-align:center}
+h2{font-size:32px;color:#c29aff;margin-bottom:25px}
+.subtitle{color:#999;margin-bottom:40px;line-height:1.7}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+.card{width:260px;padding:35px 25px;border-radius:16px;background:linear-gradient(145deg,#20172e,#100d19);border:1px solid #493060;transition:.3s}
+.card:hover{transform:translateY(-9px);border-color:#b78aff;box-shadow:0 0 30px #8b4bd533}
+.card h3{color:#c8a4ff;margin-bottom:15px}
+.card p{color:#aaa;line-height:1.7}
+
+.join{background:radial-gradient(circle,#29153e,#080710 75%);padding:100px 20px}
+footer{background:#0d0a14;border-top:1px solid #302044;text-align:center;padding:30px;color:#777;font-size:13px}
+
+@media(max-width:600px){
+header{padding:0 5%;height:70px}
+.logo{font-size:22px}
+nav a{margin-left:8px;font-size:11px}
+.hero h1{letter-spacing:5px}
+.hero p{font-size:15px}
+section{padding:70px 5%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">VORTEX</div>
+<nav>
+<a href="#about">Hakkımızda</a>
+<a href="#features">Özellikler</a>
+<a href="#rules">Kurallar</a>
+</nav>
+</header>
+
+<main class="hero">
+<div class="tag">OFFICIAL COMMUNITY</div>
+<h1>VORTEX</h1>
+<p>Bir topluluktan çok daha fazlası.<br>Yeni nesil Discord deneyimine hoş geldin.</p>
+
+<div class="buttons">
+<a class="btn primary" href="https://discord.gg/acCWaa7kv" target="_blank">DISCORD'A KATIL</a>
+<a class="btn secondary" href="#about">KEŞFET</a>
+</div>
+</main>
+
+<section id="about">
+<h2>VORTEX HAKKINDA</h2>
+<p class="subtitle">Yeni arkadaşlıklar, kaliteli sohbetler ve eğlenceli bir topluluk.<br>VORTEX'te seni de aramızda görmek istiyoruz.</p>
+</section>
+
+<section id="features">
+<h2>NEDEN VORTEX?</h2>
+<p class="subtitle">Seni bekleyen ayrıcalıklar.</p>
+<div class="cards">
+<div class="card"><h3>TOPLULUK</h3><p>Yeni insanlarla tanış ve yeni arkadaşlıklar kur.</p></div>
+<div class="card"><h3>GÜVENLİK</h3><p>Aktif moderasyon ve düzenli sunucu yönetimi.</p></div>
+<div class="card"><h3>EĞLENCE</h3><p>Etkinlikler, sohbetler ve keyifli vakit.</p></div>
+</div>
+</section>
+
+<section id="rules">
+<h2>SUNUCU KURALLARI</h2>
+<div class="cards">
+<div class="card"><h3>01 / SAYGI</h3><p>Herkese karşı saygılı davran.</p></div>
+<div class="card"><h3>02 / DÜZEN</h3><p>Spam ve gereksiz mesajlardan kaçın.</p></div>
+<div class="card"><h3>03 / GÜVENLİK</h3><p>Kişisel bilgilerini koru.</p></div>
+</div>
+</section>
+
+<section class="join">
+<h2>VORTEX'E KATIL</h2>
+<p class="subtitle">Topluluğumuzun bir parçası olmaya hazır mısın?</p>
+<a class="btn primary" href="https://discord.gg/acCWaa7kv" target="_blank">ŞİMDİ KATIL</a>
+</section>
+
+<footer>© 2026 VORTEX COMMUNITY | ALL RIGHTS RESERVED</footer>
+
+</body>
+</html>
